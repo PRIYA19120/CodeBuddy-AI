@@ -1,25 +1,14 @@
-import Link from "next/link";
-
 export default function Footer() {
   return (
-    <footer className="border-t border-neutral-800 bg-neutral-950 text-neutral-400">
-      <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-6 text-sm sm:flex-row sm:items-center sm:justify-between">
-        <p>© 2026 CodeBuddy AI. All rights reserved.</p>
+    <footer className="border-t border-blue-400/15 px-6 py-6 text-center text-sm text-blue-200">
+      <p>
+        © 2026 CodeBuddy AI. Learn Skills. Build Logic.
+        Grow Together.
+      </p>
 
-        <div className="flex flex-wrap items-center gap-5">
-          <Link href="/" className="hover:text-white">
-            Home
-          </Link>
-          <Link href="/dashboard" className="hover:text-white">
-            Dashboard
-          </Link>
-          <Link href="/about" className="hover:text-white">
-            About
-          </Link>
-          <span className="text-neutral-600">GitHub</span>
-          <span className="text-neutral-600">LinkedIn</span>
-        </div>
-      </div>
+      <p className="mt-2 text-xs text-slate-400">
+        AI-Assisted Coding Learning Platform
+      </p>
     </footer>
   );
 }
